@@ -56,8 +56,8 @@ This document captures all design decisions, content preferences, and technical 
 **Social Links:** Scholar, GitHub, HF (`https://huggingface.co/swadhinp`), LinkedIn, Email (`mailto:swadhinjeet88@gmail.com`), CV with inline SVG icons and hover lift.
 
 ### Views (3 Primary Views)
-1. **Research** (`#research` or `#sensing`, `#genai`, `#airquality`, `#mobile`):
-   - 4 Research theme sub-tabs (Wireless Sensing, GenAI for Networks, Indoor Air Quality, Mobile Systems)
+1. **Research** (`#research` or `#genai`, `#sensing`, `#airquality`, `#mobile`):
+   - 4 Research theme sub-tabs (GenAI for Networks, Wireless Sensing, Indoor Air Quality, Mobile Systems)
    - Idea intro box
    - Project cards (grid with venue badges, papers, ppts, bibtex, code links)
    - Patents section (GenAI pending + Wireless granted)
@@ -72,6 +72,7 @@ This document captures all design decisions, content preferences, and technical 
    - Shipped AI products at scale (Cisco AI Assistant, PLUME, Sherlock PCAP Analyzer, AI-RRM)
    - Key statistics cards (15+ Papers, 10+ Patents, 4+ Shipped Products, PhD UT Austin)
    - Speaking, advising, and collaboration details
+   - One short plain paragraph (no heading) after Speaking & Collaborations mentioning side projects: DaltonAir (https://daltonair.co) and Shonona (https://shonona.com, sounds of Bengal: field recordings plus a Bengali podcast channel at https://www.youtube.com/shonona covering oral history, audio drama, and adda); plus a past-tense line on Swadhin Dol (https://www.youtube.com/c/SwadhinDol), an independent Bengali hip-hop/folk-rap label he used to lead, started in 2020 (do not mention Austin)
 
 ---
 
@@ -104,7 +105,7 @@ One-line hook describing the work
 
 ---
 
-## Tab 1: Wireless Sensing
+## Tab 2: Wireless Sensing
 
 ### Idea Text
 > "Building multi-modal intelligent sensing systems. Using RFID, acoustic signals, and mmWave radar, we build multimodal sensing systems that track motion, measure temperature, recognize gestures, and authenticate users, enabling embodied intelligence without cameras or wearables. This is for the next generation of robotics and smart environments."
@@ -126,7 +127,7 @@ One-line hook describing the work
 
 ---
 
-## Tab 2: GenAI for Networks
+## Tab 1: GenAI for Networks
 
 ### Idea Text
 > "GenAI for real-world systems. Networks generate massive multimodal data: packets, logs, configs. We're building foundation models that understand this "language," enabling AI to diagnose problems, predict failures, and act autonomously. We are shipping AI products at scale, from foundational generative models for networks to agentic diagnostics."
@@ -157,6 +158,7 @@ One-line hook describing the work
 1. MIRO (SenSys'26) - NOT in this tab anymore, moved to Sensing
 2. CO₂ AR (CHI'26) - "AR game to find and disperse indoor CO₂ hotspots"
 3. DALTON (JCSS'24) - "Mapping indoor air pollution dynamics across India"
+2a. DALTON card also links to DaltonAir startup (https://daltonair.co) as a plain link, not highlighted
 4. Air Quality Dataset (NeurIPS'24) - "Indoor air quality dataset with daily activities in low-income communities" → [Dataset](https://github.com/prasenjit52282/dalton-dataset)
 5. Air Track (MobileHCI'24) - "Using air quality monitors to detect indoor occupancy"
 
@@ -299,7 +301,7 @@ The site uses URL hash fragments to preserve tab state across navigation:
 - Clicking a tab updates the URL hash (e.g., `#sensing`, `#genai`, `#airquality`, `#mobile`)
 - When user clicks a PDF link and uses browser back button, the hash is restored
 - Page automatically switches to the correct tab based on hash
-- Defaults to `#sensing` if no hash is present
+- Defaults to `#genai` if no hash is present
 
 **Implementation:**
 - `switchToTab(tabId)` - Core function that handles tab switching

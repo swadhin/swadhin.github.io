@@ -129,14 +129,14 @@
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Wireless Sensing Research",
-                "item": "https://www.swadhinpradhan.com/#sensing"
+                "name": "GenAI for Networks",
+                "item": "https://www.swadhinpradhan.com/#genai"
             },
             {
                 "@type": "ListItem",
                 "position": 3,
-                "name": "GenAI for Networks",
-                "item": "https://www.swadhinpradhan.com/#genai"
+                "name": "Wireless Sensing Research",
+                "item": "https://www.swadhinpradhan.com/#sensing"
             },
             {
                 "@type": "ListItem",
@@ -1235,14 +1235,91 @@
         
         <!-- Tabs -->
         <div class="tabs" role="tablist">
-            <button class="tab-btn active" data-tab="sensing" role="tab" aria-selected="true">Wireless Sensing</button>
-            <button class="tab-btn" data-tab="genai" role="tab" aria-selected="false">GenAI for Networks</button>
+            <button class="tab-btn active" data-tab="genai" role="tab" aria-selected="true">GenAI for Networks</button>
+            <button class="tab-btn" data-tab="sensing" role="tab" aria-selected="false">Wireless Sensing</button>
             <button class="tab-btn" data-tab="airquality" role="tab" aria-selected="false">Indoor Air Quality</button>
             <button class="tab-btn" data-tab="mobile" role="tab" aria-selected="false">Mobile Systems</button>
         </div>
         
+        <!-- Tab: GenAI for Networks -->
+        <section class="tab-content active" id="genai" role="tabpanel" aria-label="GenAI for Networks">
+            <article class="idea">
+                <strong>GenAI for real-world systems.</strong> Networks generate massive multimodal data: packets, logs, configs. We're building foundation models that understand this "language," enabling AI to diagnose problems, predict failures, and act autonomously.
+            </article>
+            
+            <div class="projects">
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">APEX</span>
+                        <span class="badge badge-chi">ICML'26</span>
+                    </div>
+                    <p class="project-hook">Building network-native time-series foundation model</p>
+                    <div class="project-links">
+                        <a href="https://arxiv.org/abs/2606.11553" target="_blank" rel="noopener">Paper</a>
+                        <a href="https://www.linkedin.com/posts/swadhin-pradhan-32b51613_edgeai-machinelearning-ai4networks-activity-7482303696450813952-Nzn0" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </article>
+                
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">Cisco AIA</span>
+                        <span class="badge badge-infocom">Product</span>
+                    </div>
+                    <p class="project-hook">RAG + LLM driven assistant for network operations</p>
+                    <div class="project-links">
+                        <a href="https://www.cisco.com/site/us/en/solutions/artificial-intelligence/ai-assistant/index.html" target="_blank" rel="noopener">Learn more</a>
+                    </div>
+                </article>
+                
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">PLUME</span>
+                        <span class="badge badge-infocom">PRODUCT</span>
+                    </div>
+                    <p class="project-hook">Protocol-aware foundation model for 802.11 traces</p>
+                    <div class="project-links">
+                        <a href="https://arxiv.org/abs/2603.13647" target="_blank" rel="noopener">Paper 1</a>
+                        <a href="https://arxiv.org/pdf/2606.20587" target="_blank" rel="noopener">Paper 2</a>
+                    </div>
+                </article>
+                
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">Sherlock</span>
+                        <span class="badge badge-infocom">Product</span>
+                    </div>
+                    <p class="project-hook">GenAI-powered PCAP analysis for network troubleshooting</p>
+                    <div class="project-links">
+                        <a href="https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Troubleshooting_and_Support/Troubleshooting/AI_PCAP_Analyzer" target="_blank" rel="noopener">AI PCAP Analyzer</a>
+                    </div>
+                </article>
+                
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">AI-RRM</span>
+                        <span class="badge badge-infocom">Product</span>
+                    </div>
+                    <p class="project-hook">AI-driven Radio Resource Management for networks</p>
+                    <div class="project-links">
+                        <a href="https://documentation.meraki.com/Wireless/Operate_and_Maintain/User_Guides/Radio_Settings/AI_-_RRM" target="_blank" rel="noopener">AI-RRM Docs</a>
+                    </div>
+                </article>
+                
+                <article class="project">
+                    <div class="project-header">
+                        <span class="project-name">NLY</span>
+                        <span class="badge badge-sensys">Product</span>
+                    </div>
+                    <p class="project-hook">ML-driven network configuration recommendations</p>
+                    <div class="project-links">
+                        <a href="https://meraki.cisco.com/blog/2021/09/use-data-to-define-your-network-with-meraki-health/" target="_blank" rel="noopener">Meraki Health</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
         <!-- Tab: Sensing -->
-        <section class="tab-content active" id="sensing" role="tabpanel" aria-label="Wireless Sensing Research">
+        <section class="tab-content" id="sensing" role="tabpanel" aria-label="Wireless Sensing Research">
             <article class="idea">
                 <strong>Building intelligent sensing systems.</strong> Using RFID, acoustic signals, and mmWave radar, we build intelligent sensing systems that track motion, measure temperature, recognize gestures, and authenticate users without cameras or wearables.
             </article>
@@ -1372,83 +1449,6 @@
                 </div>
         </section>
         
-        <!-- Tab: GenAI for Networks -->
-        <section class="tab-content" id="genai" role="tabpanel" aria-label="GenAI for Networks">
-            <article class="idea">
-                <strong>GenAI for real-world systems.</strong> Networks generate massive multimodal data: packets, logs, configs. We're building foundation models that understand this "language," enabling AI to diagnose problems, predict failures, and act autonomously.
-            </article>
-            
-            <div class="projects">
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">APEX</span>
-                        <span class="badge badge-chi">ICML'26</span>
-                    </div>
-                    <p class="project-hook">Building network-native time-series foundation model</p>
-                    <div class="project-links">
-                        <a href="https://arxiv.org/abs/2606.11553" target="_blank" rel="noopener">Paper</a>
-                        <a href="https://www.linkedin.com/posts/swadhin-pradhan-32b51613_edgeai-machinelearning-ai4networks-activity-7482303696450813952-Nzn0" target="_blank" rel="noopener">LinkedIn</a>
-                    </div>
-                </article>
-                
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">Cisco AIA</span>
-                        <span class="badge badge-infocom">Product</span>
-                    </div>
-                    <p class="project-hook">RAG + LLM driven assistant for network operations</p>
-                    <div class="project-links">
-                        <a href="https://www.cisco.com/site/us/en/solutions/artificial-intelligence/ai-assistant/index.html" target="_blank" rel="noopener">Learn more</a>
-                    </div>
-                </article>
-                
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">PLUME</span>
-                        <span class="badge badge-infocom">PRODUCT</span>
-                    </div>
-                    <p class="project-hook">Protocol-aware foundation model for 802.11 traces</p>
-                    <div class="project-links">
-                        <a href="https://arxiv.org/abs/2603.13647" target="_blank" rel="noopener">Paper 1</a>
-                        <a href="https://arxiv.org/pdf/2606.20587" target="_blank" rel="noopener">Paper 2</a>
-                    </div>
-                </article>
-                
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">Sherlock</span>
-                        <span class="badge badge-infocom">Product</span>
-                    </div>
-                    <p class="project-hook">GenAI-powered PCAP analysis for network troubleshooting</p>
-                    <div class="project-links">
-                        <a href="https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Troubleshooting_and_Support/Troubleshooting/AI_PCAP_Analyzer" target="_blank" rel="noopener">AI PCAP Analyzer</a>
-                    </div>
-                </article>
-                
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">AI-RRM</span>
-                        <span class="badge badge-infocom">Product</span>
-                    </div>
-                    <p class="project-hook">AI-driven Radio Resource Management for networks</p>
-                    <div class="project-links">
-                        <a href="https://documentation.meraki.com/Wireless/Operate_and_Maintain/User_Guides/Radio_Settings/AI_-_RRM" target="_blank" rel="noopener">AI-RRM Docs</a>
-                    </div>
-                </article>
-                
-                <article class="project">
-                    <div class="project-header">
-                        <span class="project-name">NLY</span>
-                        <span class="badge badge-sensys">Product</span>
-                    </div>
-                    <p class="project-hook">ML-driven network configuration recommendations</p>
-                    <div class="project-links">
-                        <a href="https://meraki.cisco.com/blog/2021/09/use-data-to-define-your-network-with-meraki-health/" target="_blank" rel="noopener">Meraki Health</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-        
         <!-- Tab: Indoor Air Quality -->
         <section class="tab-content" id="airquality" role="tabpanel" aria-label="Indoor Air Quality Research">
             <article class="idea">
@@ -1479,6 +1479,7 @@
                         <a href="ppts/dalton_compass24_presentation.pptx">PPT</a>
                         <a href="https://youtu.be/sOo6uAFmQPY" target="_blank">Video</a>
                         <a href="bibs/dalton.bib">Bib</a>
+                        <a href="https://daltonair.co" target="_blank" rel="noopener">DaltonAir</a>
                     </div>
                 </article>
                 
@@ -2174,6 +2175,9 @@
                 <p>
                     I regularly publish and review for MobiCom, CHI, SenSys, UbiComp, INFOCOM, and NeurIPS. I'm always open to technical talks, academic collaborations, and research advising. Connect via <a href="mailto:swadhinjeet88@gmail.com">Email</a>, <a href="https://www.linkedin.com/in/swadhin-pradhan-32b51613/" target="_blank" rel="noopener">LinkedIn</a>, or follow on <a href="https://github.com/swadhin" target="_blank" rel="noopener">GitHub</a> and <a href="https://huggingface.co/swadhinp" target="_blank" rel="noopener">Hugging Face</a>.
                 </p>
+                <p>
+                    Outside Cisco, I'm also involved with two ventures. <a href="https://daltonair.co" target="_blank" rel="noopener">DaltonAir</a> builds a wearable indoor air-safety device on top of our DALTON research. <a href="https://shonona.com" target="_blank" rel="noopener">Shonona</a> captures the sounds of Bengal: 200+ field recordings from Kolkata streets, Durga Pujo, local trains, and the Sundarban, along with a Bengali <a href="https://www.youtube.com/shonona" target="_blank" rel="noopener">YouTube channel</a> of oral-history, audio-drama, and adda podcasts. Earlier, I led <a href="https://www.youtube.com/c/SwadhinDol" target="_blank" rel="noopener">Swadhin Dol</a>, an independent music label we started in 2020 to give Bengali hip-hop, rap, and folk-rap artists from Kolkata and small towns across West Bengal a stage for original music.
+                </p>
             </div>
         </div>
         
@@ -2350,9 +2354,9 @@
                 switchSection('research', false);
                 switchToTab(hash);
             } else {
-                // Default to research view with sensing tab
+                // Default to research view with GenAI tab
                 switchSection('research', false);
-                switchToTab('sensing');
+                switchToTab('genai');
             }
         }
         
