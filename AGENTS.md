@@ -220,7 +220,7 @@ Rendered as one compact paragraph in the `.recognition` strip. Each project ment
 ### Press Links
 **RTSense:**
 - Paper: `papers/rtsense.pdf` (linked from project name)
-- UT Austin CS News: https://www.cs.utexas.edu/news/2021/exploring-passive-rfid-tag-use-sensory-technology
+- UTCS News: https://www.cs.utexas.edu/news/2021/exploring-passive-rfid-tag-use-sensory-technology
 
 **REVOLT:**
 - Paper: `papers/revolt_ubicomp_swadhin.pdf` (linked from project name)
@@ -231,7 +231,6 @@ Rendered as one compact paragraph in the `.recognition` strip. Each project ment
 - The Guardian: https://www.theguardian.com/commentisfree/2015/may/05/passwords-activpass-security-codes
 - Boston Globe: https://www.bostonglobe.com/ideas/2015/05/12/one-simple-solution-for-online-passwords/WNeYN6HrVLdobXdnEA1WsN/story.html
 - NDTV: https://www.ndtv.com/offbeat/bugged-with-passwords-your-daily-activity-could-help-you-log-in-1239362
-- American Banker: https://www.americanbanker.com/bank-technology/authentication-advances-may-finally-kill-passwords-and-pins-1074298-1.html
 
 ---
 
