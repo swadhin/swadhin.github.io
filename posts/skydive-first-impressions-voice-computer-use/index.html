@@ -543,7 +543,10 @@
 
             <div class="post-detail-article">
                 <p>
-                    I have been using Skydive, OpenAI's new voice-driven agent that watches the screen and drives the mouse and keyboard for you. The first experience is genuinely impressive: you speak, and the computer moves. But after a few days, three gaps stand out. None of them is about model intelligence. All three are about the system around the model.
+                    I have been trying Skydive, OpenAI's new voice-driven agent. It watches your screen and drives the mouse and keyboard for you. The first session is genuinely impressive: you speak, and the computer moves.
+                </p>
+                <p>
+                    After a few days, though, three gaps stand out. None of them is about how smart the model is. All three are about the system around it: the software it has to operate, the trust we give it, and the way we talk to it.
                 </p>
 
                 <figure class="post-figure">
@@ -601,19 +604,41 @@
                     </figcaption>
                 </figure>
 
-                <h2>1. Software is not built for voice-driven agents</h2>
+                <h2>1. Software is still built for human eyes and hands</h2>
                 <p>
-                    Today's applications assume a human looking at the screen and clicking. The agent therefore has to see a frame, reason, click, and check the next frame, over and over. It may be 4x faster than me at some tasks, but it reaches that speed by brute force: many model calls to do what a single API call could. <strong>Faster than a human is not the same as efficient.</strong> Until software exposes intent-level actions to agents, we will keep paying a large compute tax to imitate a mouse.
+                    Today's applications assume a person is looking at the screen and clicking. So the agent works the way a person would: it looks at a frame, decides what to do, clicks, and looks again. Then it repeats that loop, step after step.
+                </p>
+                <p>
+                    On some tasks it is about 4x faster than me. But it gets there by brute force, spending many model calls on what a single API call could do. <strong>Faster than a human is not the same as efficient.</strong>
+                </p>
+                <p>
+                    Until applications expose intent-level actions to agents ("archive these emails," rather than "click here, then here"), we will keep paying a large compute tax to imitate a mouse.
                 </p>
 
-                <h2>2. Privacy and security run on trust</h2>
+                <h2>2. Privacy and security still run on trust</h2>
                 <p>
-                    An agent that sees everything on the screen and can act anywhere is a huge question mark. Right now the model is simple: you trust the agent, the provider, and every page the agent reads. That is not a security construct. In my PhD work on <a href="../../papers/revolt_ubicomp_swadhin.pdf">voice replay attacks</a> and <a href="../../papers/activpass_chi_2015.pdf">password-free authentication</a>, we learned that security people will not use does not exist. We need usable constructs: scoped, per-task permissions, visible audit of what the agent saw and did, and confirmation that does not train people to click "yes" blindly.
+                    An agent that sees everything on your screen and can act anywhere raises an obvious question: what keeps it from doing the wrong thing? Today the answer is trust. You trust the agent, you trust the provider, and you trust every page the agent reads along the way. That is not a security model.
+                </p>
+                <p>
+                    During my PhD, our work on <a href="../../papers/revolt_ubicomp_swadhin.pdf">voice replay attacks</a> and <a href="../../papers/activpass_chi_2015.pdf">password-free authentication</a> taught us one lesson that applies directly here: security that people will not use does not really exist. Agents need protections that are both strong and usable:
+                </p>
+                <ul>
+                    <li><strong>Scoped permissions</strong> that last for one task, not forever.</li>
+                    <li><strong>A visible audit trail</strong> of what the agent saw and what it did.</li>
+                    <li><strong>Meaningful confirmations</strong>, not prompts that train people to click "yes" without reading.</li>
+                </ul>
+
+                <h2>3. Voice works in bursts, not for hours</h2>
+                <p>
+                    Voice is great for a quick command. It is poor for an hour of work. Talking nonstop is tiring, and in an office or at home it disturbs everyone around you.
+                </p>
+                <p>
+                    Silent speech interfaces, which read the movements of speech without any sound, are one middle path. I suspect the real answer is a blend: a few spoken words combined with gaze, gesture, or context the system already senses. Then we would speak only when speaking is the natural thing to do.
                 </p>
 
-                <h2>3. Voice is intermittent, not continuous</h2>
+                <h2>What comes next</h2>
                 <p>
-                    Voice is great for a quick command. It is poor for an hour of work. Talking continuously is tiring, and in an office or at home it is intrusive to everyone around you. Silent speech interfaces are one middle path, reading articulation without sound. But I suspect the answer is something else: a channel that mixes a few spoken words with gaze, gesture, or context the system already senses, so that we speak only when speaking is the natural thing to do.
+                    None of this takes away from what Skydive gets right. It proves the hard part is possible. The remaining work is less about the model and more about everything we build around it.
                 </p>
 
                 <blockquote>
