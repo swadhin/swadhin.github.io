@@ -42,6 +42,8 @@ This document captures all design decisions, content preferences, and technical 
 ```
 [Avatar 130px]   ML Lead @ Cisco · PhD, UT Austin
                  Building Physical AI, wireless sensing, and network foundation models.
+                 Two-line intro (.hero-intro): Cisco Meraki work + UT Austin PhD sensing
+                 Contact line (.hero-contact): "Open to talks, collaborations, and advising: <email>"
                  [Scholar] [GitHub] [HF] [LinkedIn] [Email] [CV]
 ```
 
@@ -60,8 +62,7 @@ This document captures all design decisions, content preferences, and technical 
    - 4 Research theme sub-tabs (GenAI for Networks, Wireless Sensing, Indoor Air Quality, Mobile Systems)
    - Idea intro box
    - Project cards (grid with venue badges, papers, ppts, bibtex, code links)
-   - Patents section (GenAI pending + Wireless granted)
-   - Press coverage section (RTSense, REVOLT, ActivPass)
+   - Compact "Patents" and "Press" strip (.recognition): two short paragraphs, not card grids, to keep the page from feeling CV-like
 2. **Posts** (`#posts` and standalone `/posts/XXX/` pages):
    - Technical essays & writing list styled in steipete.me aesthetic
    - Dedicated standalone pages with clean URLs (e.g. `/posts/why-architecture-convergence-is-not-model-convergence/`, `/posts/how-a-140m-protocol-aware-model-outperformed-trillion-parameter-llms/`, `/posts/apex-time-series-foundation-models/`)
@@ -180,6 +181,8 @@ One-line hook describing the work
 
 ## Patents Section
 
+Rendered as one compact paragraph in the `.recognition` strip (no cards, no patent numbers shown). Content source:
+
 ### Structure
 Two subsections:
 1. **GenAI for Networks (Filed 2024-2026, Pending)** - 4 key patents + "and 5+ more"
@@ -209,7 +212,7 @@ Three projects highlighted with press coverage:
 3. **ActivPass** - Password-free authentication using daily activity
 
 ### Format
-Each project card includes:
+Rendered as one compact paragraph in the `.recognition` strip. Each project mentions:
 - Project name (hyperlinked to paper PDF)
 - Brief description
 - Links to press articles
