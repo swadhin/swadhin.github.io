@@ -5,8 +5,15 @@
     <link>https://www.swadhinpradhan.com/</link>
     <description>I am Swadhin. ML Lead @Cisco, PhD @UTAustin. Physical AI, Multimodal Sensing, and GenAI for Networks.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.swadhinpradhan.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Skydive First Impressions: Three Gaps in Voice-Driven Computer Use</title>
+      <link>https://www.swadhinpradhan.com/posts/skydive-first-impressions-voice-computer-use/</link>
+      <guid>https://www.swadhinpradhan.com/posts/skydive-first-impressions-voice-computer-use/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Skydive shows that a model can drive a computer by voice. But three gaps stand out, and none of them is about model intelligence: software built for human eyes and hands makes the agent fast but computationally wasteful, privacy and security still run on trust rather than usable constructs, and voice is an intermittent input, not a continuous one.</description>
+    </item>
     <item>
       <title>Why Architecture Convergence is Not Model Convergence</title>
       <link>https://www.swadhinpradhan.com/posts/why-architecture-convergence-is-not-model-convergence/</link>

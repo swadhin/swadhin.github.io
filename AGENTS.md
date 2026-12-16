@@ -65,7 +65,7 @@ This document captures all design decisions, content preferences, and technical 
    - Compact "Patents" and "Press" strip (.recognition): two short paragraphs, not card grids, to keep the page from feeling CV-like
 2. **Posts** (`#posts` and standalone `/posts/XXX/` pages):
    - Technical essays & writing list styled in steipete.me aesthetic
-   - Dedicated standalone pages with clean URLs (e.g. `/posts/why-architecture-convergence-is-not-model-convergence/`, `/posts/how-a-140m-protocol-aware-model-outperformed-trillion-parameter-llms/`, `/posts/apex-time-series-foundation-models/`)
+   - Dedicated standalone pages with clean URLs (e.g. `/posts/why-architecture-convergence-is-not-model-convergence/`, `/posts/how-a-140m-protocol-aware-model-outperformed-trillion-parameter-llms/`, `/posts/apex-time-series-foundation-models/`, `/posts/skydive-first-impressions-voice-computer-use/`)
    - Post item with Title, Date + Calendar icon, Reading time, and Excerpt
 3. **About** (`#about`):
    - In-depth story & journey: UT Austin PhD dissertation, NEC Labs, Cisco Meraki Tech Lead
